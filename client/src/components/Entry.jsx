@@ -1,21 +1,21 @@
 import mapMarker from "../assets/marker.png";
 
-export default function Entry(props) {
+export default function Entry({image, country, map, entryTitle, tripDate, entryText}) {
   return (
     <article className="journal-entry">
       <div className="main-img-containter">
-        <img className="main-img" src={props.image} alt="mount fuji" />
+        <img className="main-img" src={image} alt="mount fuji" />
       </div>
       <div className="info-container">
         <img className="map-marker" src={mapMarker} alt="map marker icon" />
-        <span className="country">{props.country}</span>
-        <a href={props.map}>
+        <span className="country">{country}</span>
+        <a href={map}>
           View on Google Maps
         </a>
-        <h2 className="entry-title">{props.entryTitle}</h2>
-        <p className="trip-dates">{props.tripDate}</p>
+        <h2 className="entry-title">{entryTitle}</h2>
+        <p className="trip-dates">{tripDate}</p>
         <p className="entry-text">
-          {props.entryText}
+          {entryText}
         </p>
       </div>
     </article>
