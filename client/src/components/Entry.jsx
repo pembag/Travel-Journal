@@ -4,7 +4,7 @@ export default function Entry({image, country, map, entryTitle, tripDate, entryT
   return (
     <article className="journal-entry">
       <div className="main-img-containter">
-        <img className="main-img" src={image} alt="mount fuji" />
+        <img className="main-img" src={image.src} alt={image.alt}/>
       </div>
       <div className="info-container">
         <img className="map-marker" src={mapMarker} alt="map marker icon" />
